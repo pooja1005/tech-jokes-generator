@@ -1,0 +1,6 @@
+[
+  { "id": "1", "category": "java", "content": "Why do Java developers wear glasses? Because they can’t C#." },
+  { "id": "2", "category": "backend", "content": "99 little bugs in the code, 99 little bugs. Take one down, patch it around, 127 little bugs in the code…" },
+  { "id": "3", "category": "frontend", "content": "How many frontend developers does it take to change a light bulb? None. They just make darkness a feature." },
+  { "id": "4", "category": "devops", "content": "Why did the DevOps engineer cross the road? To automate the chicken." }
+]
